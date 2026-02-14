@@ -1,0 +1,154 @@
+* {
+  box-sizing: border-box;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+body {
+  background: #f4f6f9;
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.card {
+  width: 480px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Header */
+.card-header {
+  text-align: center;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+  color: #333;
+}
+
+/* Form */
+form {
+  padding: 24px;
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.field {
+  flex: 1;
+}
+
+.field.full {
+  flex: 100%;
+}
+
+/* Inputs */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 14px;
+  background: #fafafa;
+  transition: 0.2s;
+  color: #999;
+}
+
+input::placeholder {
+  color: #999;
+}
+
+input:not(:placeholder-shown),
+select:not(:has(option[value=""]:checked)) {
+  color: #333;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #fff;
+  color: #333;
+}
+
+/* Checkboxes */
+.checks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 10px 0 14px;
+}
+
+.check-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.check-item input {
+  width: 16px;
+  height: 16px;
+  accent-color: #e5e7eb;
+  cursor: pointer;
+}
+
+.check-item span {
+  user-select: none;
+}
+
+/* Button */
+.btn {
+  width: 100%;
+  background: #2563eb;
+  border: none;
+  padding: 12px;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 6px;
+}
+
+.btn:hover {
+  background: #1e4ed8;
+}
+
+/* Footer */
+.login {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 12px;
+  color: #666;
+}
+
+.login a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+.login a:hover {
+  text-decoration: underline;
+}
+
+/* Mobile */
+@media (max-width: 500px) {
+  .card {
+    width: 90%;
+  }
+
+  .row {
+    flex-direction: column;
+  }
+}

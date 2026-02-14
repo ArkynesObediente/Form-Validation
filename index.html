@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register</title>
+  <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<div class="container">
+  <div class="card">
+    <div class="card-header">Register</div>
+
+    <form id="registerForm">
+
+      <div class="row">
+        <div class="field">
+          <input type="text" id="firstName" placeholder="First Name" required>
+        </div>
+        <div class="field">
+          <input type="text" id="lastName" placeholder="Last Name" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <input type="text" id="username" placeholder="Username" required>
+        </div>
+        <div class="field">
+          <input type="tel" id="phone" placeholder="Phone Number" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <select id="gender" required>
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+            <option>Prefer not to say</option>
+          </select>
+        </div>
+        <div class="field">
+          <input type="date" id="birthday" required placeholder="Birthday">
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field full">
+          <input type="email" id="email" placeholder="Your E-Mail Address" required>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field full">
+          <select id="country" required>
+            <option value="">Select Country</option>
+            <option>Philippines</option>
+            <option>United States</option>
+            <option>Canada</option>
+            <option>Australia</option>
+            <option>United Kingdom</option>
+            <option>Japan</option>
+            <option>South Korea</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="row">
+        <div class="field">
+          <input type="password" id="password" placeholder="Password" required>
+        </div>
+        <div class="field">
+          <input type="password" id="confirmPassword" placeholder="Confirm Password" required>
+        </div>
+      </div>
+
+      <button type="submit" class="btn">Register</button>
+
+      <p class="login">
+        Already have an account? <a href="#">Login</a>
+      </p>
+
+    </form>
+  </div>
+</div>
+
+<script src="js.js"></script>
+
+</body>
+</html>
